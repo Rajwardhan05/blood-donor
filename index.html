@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeLink - Blood Donor Directory</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header><a class="logo" href="#home">♥ LifeLink</a><a href="#join">Join as a donor</a></header>
+
+  <main id="home">
+    <section class="hero">
+      <div>
+        <p class="label">LOCAL BLOOD DONOR DIRECTORY</p>
+        <h1>Give blood.<br><span>Share hope.</span></h1>
+        <p>Find a willing donor near you. A little help can mean a lot.</p>
+        <a class="button" href="#find">Find a donor</a>
+        <a class="button light" href="#join">Become a donor</a>
+      </div>
+      <div class="heart">♥</div>
+    </section>
+
+    <section class="section" id="find">
+      <p class="label">DONOR DIRECTORY</p>
+      <h2>Find donors nearby</h2>
+      <div class="search">
+        <select id="blood-filter">
+          <option value="all">Any blood group</option>
+          <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+          <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+        </select>
+        <input id="area-filter" placeholder="Area or city">
+        <button class="button" id="search-button">Search</button>
+      </div>
+      <p id="result-message">A few local donors:</p>
+      <div class="donors" id="donor-list">
+        <!-- Sample donors for the project. Replace with your approved data. -->
+        <article class="donor" data-blood="O+" data-area="kothrud pune">
+          <b class="type">O+</b><div><b>Aditi Sharma</b><small>Kothrud, Pune</small></div>
+          <span class="available">Available</span><button class="button request-button">Request</button>
+        </article>
+        <article class="donor" data-blood="B+" data-area="baner pune">
+          <b class="type">B+</b><div><b>Rohan Mehta</b><small>Baner, Pune</small></div>
+          <span class="available">Available</span><button class="button request-button">Request</button>
+        </article>
+        <article class="donor" data-blood="A-" data-area="aundh pune">
+          <b class="type">A-</b><div><b>Maya Iyer</b><small>Aundh, Pune</small></div>
+          <span class="available">Available</span><button class="button request-button">Request</button>
+        </article>
+        <article class="donor" data-blood="O-" data-area="shivajinagar pune">
+          <b class="type">O-</b><div><b>Kabir Khan</b><small>Shivajinagar, Pune</small></div>
+          <span class="available">Available</span><button class="button request-button">Request</button>
+        </article>
+      </div>
+      <p class="privacy">No phone numbers are shown or shared. Please coordinate donations with a hospital.</p>
+    </section>
+
+    <section class="section how">
+      <p class="label">HOW IT WORKS</p><h2>Three simple steps</h2>
+      <p>1. Search by blood group and area.</p>
+      <p>2. Send a request to a matching donor.</p>
+      <p>3. Confirm all donation details with a hospital.</p>
+    </section>
+
+    <section class="section" id="join">
+      <p class="label">JOIN THE COMMUNITY</p><h2>Become a donor</h2>
+      <p>The form shows a confirmation message. This version does not save or send your details.</p>
+      <form id="donor-form">
+        <input id="donor-name" placeholder="Enter your name" required>
+        <select id="donor-blood" required>
+          <option value="">Blood group</option>
+          <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+          <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+        </select>
+        <input id="donor-area" placeholder="City and Area" required>
+        <label class="consent"><input id="donor-consent" type="checkbox" required> I agree to appear in the directory.</label>
+        <button class="button">Try signup demo</button>
+      </form>
+    </section>
+  </main>
+  <footer>LifeLink | Student project | HTML, CSS and JavaScript</footer>
+  <script src="./code.js"></script>
+</body>
+</html>7
